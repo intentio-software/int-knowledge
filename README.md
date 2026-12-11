@@ -7,6 +7,8 @@ agents through the companion MCP server.
 ![License](https://img.shields.io/badge/license-personal%20use-blue)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)
 
+![A vault open in Intentio Knowledge, with a note, its backlinks and its outline](docs/screenshots/vault.png)
+
 ## What it is
 
 - **A vault is a folder.** No database, no proprietary format, no lock-in. Point the app at a
